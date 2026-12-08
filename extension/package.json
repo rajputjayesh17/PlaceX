@@ -1,0 +1,24 @@
+{
+  "name": "placementiq-extension",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "PlaceX Active Learning Tracker — Chrome Extension (Manifest V3)",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "tsc --noEmit && vite build",
+    "lint": "eslint src tests",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@types/chrome": "^0.0.291",
+    "@types/node": "^22.10.0",
+    "eslint": "^9.20.0",
+    "globals": "^15.15.0",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.24.0",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "PlaceX Active Learning Tracker",
+  "version": "0.1.0",
+  "description": "Privacy-first active study timer for approved learning platforms synced with PlaceX / PlacementIQ.",
+  "permissions": ["tabs", "idle", "storage", "alarms"],
+  "host_permissions": [
+    "http://localhost:4000/*",
+    "http://127.0.0.1:4000/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PlaceX Active Learning Tracker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
